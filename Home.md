@@ -1,4 +1,4 @@
-Welcome to the VoxelGame wiki!
+Welcome to the EverPhase wiki!
 
 Squashing all together into one page - there's not much to write here yet:
 
